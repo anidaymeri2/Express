@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= title %></title>
+      <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 50px;
+            text-align: center;
+        }
+
+        input, button {
+            padding: 6px 10px;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        h3 {
+            color: green;
+        }
+
+        nav a {
+            margin: 0 5px;
+            text-decoration: none;
+            color: #007BFF;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>Login Page</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/login">Login</a>
+</nav>
+
+
+<form action="/login" method="POST">
+    <label>Login:</label><br>
+    <input type="text" name="login" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<% if (message) { %>
+    <h3><%= message %></h3>
+<% } %>
+
+
+</body>
+</html>
